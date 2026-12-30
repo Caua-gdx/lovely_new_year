@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para você, à meia-noite</title>
+<meta name="claude:search" content="Mensagem romântica de ano novo com contagem regressiva. Um coração pulsa até a meia-noite; depois, a pessoa toca nele para abrir uma carta, fotos do casal e fogos em forma de coração. Visual vinho e coral. Cartão digital, carta de amor, countdown.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playwrite+BR:wght@300;400&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{--bg:#4a0826;--deep:#30041a;--coral:#ff5f6d;--pink:#ffc2c7;--ink:#fff3f1}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playwrite BR",cursive;font-weight:400;line-height:1.5;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,6vw,44px)}h2{font-size:clamp(24px,5vw,34px)}
+p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#capa{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px 16px;text-align:center;background:radial-gradient(circle at 50% 45%,#8a1540,var(--bg) 60%)}
+#coracao{border:0;background:none;padding:0;width:min(66vw,42vh,340px);cursor:pointer;color:inherit;border-radius:40%;animation:bate 1.6s ease-in-out infinite}
+#coracao:focus-visible{outline:3px solid var(--ink);outline-offset:8px}
+#coracao svg{display:block;width:100%}
+@keyframes bate{0%,40%,100%{transform:scale(1)}12%{transform:scale(1.06)}24%{transform:scale(1)}32%{transform:scale(1.035)}}
+#tempo{display:flex;gap:clamp(14px,5vw,36px);font-variant-numeric:tabular-nums}
+#tempo b{display:block;font-size:clamp(32px,9vw,52px);line-height:1.1;font-weight:600}
+#tempo span{font-size:14px;color:var(--pink)}
+#dica{min-height:28px;color:var(--pink)}
+</style>
+<main>
+<section id="capa">
+  <h1 id="titulo">Tem uma mensagem guardada aqui</h1>
+  <button id="coracao" type="button" aria-label="Abrir a mensagem">
+    <svg viewBox="0 0 200 184" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8a86"/><stop offset="1" stop-color="#ec3459"/></linearGradient>
+      <clipPath id="c"><path d="M100 178C40 134 8 100 8 58 8 28 30 8 56 8c20 0 36 11 44 28C108 19 124 8 144 8c26 0 48 20 48 50 0 42-32 76-92 120Z"/></clipPath></defs>
+      <g clip-path="url(#c)"><path fill="url(#g)" d="M0 0h200v184H0z"/><path fill="#c51f4a" opacity=".55" d="M200 30c-4 66-52 110-124 128l24 30h100z"/><path d="M28 62c0-20 12-33 29-35" fill="none" stroke="#ffe3e0" stroke-width="9" stroke-linecap="round"/></g>
+    </svg>
+  </button>
+  <div id="tempo" role="timer"></div>
+  <p id="dica" aria-live="polite">Ela se abre à meia-noite do dia 1º de janeiro.</p>
+</section>
+
+<style>
+#carta{background:var(--coral);color:#30041a;padding:clamp(56px,9vw,104px) max(20px,5vw)}
+#carta>div{max-width:620px;margin:auto;display:grid;gap:20px;font-size:clamp(17px,2.4vw,20px)}
+#fotos{padding:clamp(56px,9vw,96px) max(20px,5vw);text-align:center}
+#album{max-width:1040px;margin:40px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:32px}
+figure{margin:0;width:min(100%,290px);background:var(--ink);color:#4a0826;padding:12px 12px 16px;box-shadow:0 14px 0 -4px var(--deep);transform:rotate(-2deg)}
+figure:nth-child(even){transform:rotate(2deg) translateY(10px)}
+figure img,figure div{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--pink)}
+figure div{display:grid;place-items:center}figure div svg{width:38%}
+figcaption{margin-top:12px;font-size:16px}
+#fim{background:var(--deep);padding:clamp(56px,9vw,96px) 20px;text-align:center}
+#fogos{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+</style>
+<div id="aberta" hidden>
+  <section id="carta" tabindex="-1"><div>
+    <h2>Feliz ano novo, meu amor</h2>
+    <p>Queria estar do seu lado agora, te abraçando enquanto os fogos estouram. Este ano a virada vai ser de longe, então deixei este pedacinho de mim guardado para chegar na hora certa.</p>
+    <p>Obrigado por cada risada, cada conversa e cada dia que ficou melhor porque você estava nele. A distância aperta a saudade, mas não muda o que eu sinto.</p>
+    <p>Que 2027 traga tudo o que você sonha, e que eu esteja por perto para ver acontecer. O meu primeiro pensamento do ano é você.</p>
+    <p><strong>Eu te amo.</strong></p>
+  </div></section>
+  <section id="fotos"><h2>Nós dois</h2><div id="album"></div></section>
+  <section id="fim"><h2>Até o nosso próximo abraço</h2></section>
+</div>
+</main>
+<canvas id="fogos" aria-hidden="true"></canvas>
+
+<script>
+{
+// Data e hora em que a mensagem abre (-03:00 = horário de Brasília)
+const ABRE = new Date('2027-01-01T00:00:00-03:00').getTime();
+// Fotos: src = arquivo da foto; sem src aparece um espaço reservado
+const FOTOS = [
+  {src:'meu_amor1.jpg', legenda:'Minha Gatinha <3'},
+  {src:'meu_amor2.jpg', legenda:'Perfeita <3'},
+  {src:'meu_amor3.jpg', legenda:'Te Amo tanto <3'}
+];
+const $ = id => document.getElementById(id);
+const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const liberada = () => location.hash === '#previa' || Date.now() >= ABRE;
+
+for (const f of FOTOS) {
+  const fig = document.createElement('figure'), cap = document.createElement('figcaption');
+  cap.textContent = f.legenda;
+  let foto;
+  if (f.src) { foto = new Image(); foto.src = f.src; foto.alt = f.legenda; }
+  else { foto = document.createElement('div'); foto.innerHTML = '<svg viewBox="0 0 200 184"><path fill="#ff5f6d" d="M100 178C40 134 8 100 8 58 8 28 30 8 56 8c20 0 36 11 44 28C108 19 124 8 144 8c26 0 48 20 48 50 0 42-32 76-92 120Z"/></svg>'; }
+  fig.append(foto, cap); $('album').append(fig);
+}
+
+let pronta = false;
+function atualiza() {
+  if (liberada()) {
+    if (!pronta) {
+      pronta = true;
+      $('tempo').hidden = true;
+      $('titulo').textContent = 'Chegou a hora';
+      $('dica').textContent = 'Toque no coração.';
+    }
+    return;
+  }
+  const s = Math.ceil((ABRE - Date.now()) / 1000);
+  $('tempo').innerHTML = [[s/86400|0,'dias'],[(s/3600|0)%24,'horas'],[(s/60|0)%60,'min'],[s%60,'seg']]
+    .map(([n,t]) => `<div><b>${String(n).padStart(2,'0')}</b><span>${t}</span></div>`).join('');
+}
+atualiza();
+setInterval(atualiza, 250);
+addEventListener('hashchange', atualiza);
+
+const cv = $('fogos'), cx = cv.getContext('2d');
+let ps = [], rodando = false;
+function estoura(x, y, r) {
+  const cor = ['#ff8a86','#ffc2c7','#fff3f1','#ff5f6d'][Math.random()*4|0];
+  for (let i = 0; i < 64; i++) {
+    const a = i / 64 * Math.PI * 2;
+    ps.push({x, y, cor, v:1,
+      dx: 16 * Math.sin(a)**3 / 16 * r,
+      dy: -(13*Math.cos(a) - 5*Math.cos(2*a) - 2*Math.cos(3*a) - Math.cos(4*a)) / 16 * r});
+  }
+}
+function quadro() {
+  cx.clearRect(0, 0, cv.width, cv.height);
+  ps = ps.filter(p => p.v > 0);
+  for (const p of ps) {
+    p.x += p.dx; p.y += p.dy; p.dx *= .965; p.dy = p.dy * .965 + .025; p.v -= .009;
+    cx.globalAlpha = Math.max(p.v, 0); cx.fillStyle = p.cor;
+    cx.beginPath(); cx.arc(p.x, p.y, 2.6, 0, 7); cx.fill();
+  }
+  if (ps.length) requestAnimationFrame(quadro); else rodando = false;
+}
+function fogos() {
+  if (calmo) return;
+  cv.width = innerWidth; cv.height = innerHeight;
+  for (let i = 0; i < 9; i++) setTimeout(() => {
+    estoura(cv.width * (.15 + Math.random()*.7), cv.height * (.15 + Math.random()*.45), 3 + Math.random()*2.5);
+    if (!rodando) { rodando = true; requestAnimationFrame(quadro); }
+  }, i * 380);
+}
+
+$('coracao').addEventListener('click', () => {
+  if (!liberada()) { $('dica').textContent = 'Ainda não! Volta à meia-noite.'; return; }
+  atualiza();
+  $('aberta').hidden = false;
+  $('dica').textContent = 'Feliz 2027!';
+  fogos();
+  setTimeout(() => { $('carta').focus({preventScroll:true}); $('carta').scrollIntoView({behavior: calmo ? 'auto' : 'smooth'}); }, calmo ? 0 : 1500);
+});
+}
+</script>
+</body>
+</html>
